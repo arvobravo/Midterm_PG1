@@ -6,14 +6,26 @@
     border-radius: 0.5rem;
     box-shadow: 0 2px 8px #0000001a;
 
-    position: fixed;
-    left: 5rem; top: 50%;
-    transform: translateY(-50%);
-    padding: 3rem;
-    margin: 1rem;
-    max-width: 40rem;
-    overflow-wrap: break-word;
+   padding: 1rem;
+    margin: 12rem;
+    max-width: 50rem;
+    margin-left: 3rem;
+    margin-bottom: 10rem;
 }
+
+.card1 {
+    max-width: 50rem;
+    margin-left: auto;
+    
+}
+
+.card2 { 
+    max-width: 50rem;
+    margin-right: auto;
+    padding-left: 2rem;
+
+}
+
 
 .picture {
     background-color: white;
