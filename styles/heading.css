@@ -10,20 +10,14 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    
 }
- h1,h2,h3,h4,h5,h6{
+ .title, #aimtitle, #cardtitle1, #cardtitle2, #cardtitle3, #cardtitle4, #cardtitle5, #cardtitle6, #cardtitle7, #cardtitle8, #cardtitle9, #cardtitle10{
     color: #000000;
     font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
     font-weight: 700;
-    font-size: 2rem; }
-  
- h7,h8,h9,h10,h11{
-     color: #000000;
-    font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
-    font-weight: 700;
     font-size: 2rem;
- }   
+    text-align: left;
+ }
 
 header p {
     margin-block: 0.4rem;
