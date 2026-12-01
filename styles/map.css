@@ -1,0 +1,26 @@
+.introscreen {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin: 11rem 11rem 10rem 13rem
+}
+
+.aimcard {
+    text-align: justify;
+    max-width: 50%;
+    min-height: 600px;
+    background-color: #ffd500ff;
+    color: #000000;
+    box-shadow: 0 2px 8px #000000;
+    padding: 2rem;
+}
+
+#map {
+    height: 600px;
+    width: 600px;
+    min-height: 50%;
+    flex-shrink: 0;
+}
+#status { min-height: 1.6em; }
+li { margin-bottom: 0.5rem; }
+img { max-width: 100%; }

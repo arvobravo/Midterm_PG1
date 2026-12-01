@@ -7,10 +7,9 @@
     <link rel="stylesheet" href="styles/default.css">
     <link rel="stylesheet" href="styles/heading.css">
     <link rel="stylesheet" href="styles/content.css">
-    <script src="scripts/app.js" defer></script>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-    <link rel="stylesheet" href="styles/map.css">
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+    <link rel="stylesheet" href="styles/map.css">
     <script src="scripts/map.js" defer></script>
 </head>
 <body>
@@ -20,11 +19,15 @@
     </header>
 
     <main>
-        <section class="aimcard">
-            <div id="aimtitle">What do we want to achieve with this project?</div>
-            <p>We aim to provide an overview of various locations that have become an essential part of our daily university life. Through this website, we want to offer students,as well as those new to the university, whether they are beginning their studies, starting a job on campus, or arriving for a semester abroad,a glimpse into the experiences of those already familiar with the environment. The website connects real-world locations with personal experiences, memories, and tips, thereby bridging the physical world and the online realm together. Furthermore, by incorporating these experiences and memories, we hope to foster a connection to the emotional dimension of university life.</p>
-        </section>
+        <div class="introscreen">
+            <div class="aimcard">
+                <div id="aimtitle">What do we want to achieve with this project?</div>
+                <p>We aim to provide an overview of various locations that have become an essential part of our daily university life. Through this website, we want to offer students,as well as those new to the university, whether they are beginning their studies, starting a job on campus, or arriving for a semester abroad,a glimpse into the experiences of those already familiar with the environment. The website connects real-world locations with personal experiences, memories, and tips, thereby bridging the physical world and the online realm together. Furthermore, by incorporating these experiences and memories, we hope to foster a connection to the emotional dimension of university life.</p>
+            </div>
 
+            <div id="map" aria-label="Interactive map"></div>
+        </div>
+           
         <!-- Eintrag 1 -->
         <div class="entry">
             <div class="desc-left">
@@ -48,13 +51,14 @@
                 <section class="cardright">
                     <div id="cardtitle2">Main Library</div>
                     <p>This is the main library. Within the main library building, there is an old reading room, as well as a space containing the most frequently used textbooks,with multiple copies of these books available. Furthermore, the top two floors house additional books and journals, along with study areas, study rooms, computer workstations, and general seating options.</p>
+                    <p>Eileen: I come here on most days, if not the geo-library. My favorite spot are the couches on the third floor, and the main floor library because it's pretty. I also like how the library is open very late, so I was able to study well for my midterms.</p>
                 </section>
             </div>
-            <figure class="pic-left">
-                <img src="data/library.jpeg"
-                alt="View of the interior of the main library of the university of graz">
-                <figcaption>Source: Own photograph, November 2026</figcaption>
-            </figure>
+                <figure class="pic-left">
+                    <img src="data/library.jpeg"
+                    alt="View of the interior of the main library of the university of graz">
+                    <figcaption>Source: Own photograph, November 2026</figcaption>
+                </figure>
         </div>
 
         <!-- Eintrag 3 -->
@@ -66,11 +70,11 @@
                     <p>...</p>
                 </section>
             </div>
-            <figure class="pic-right">
-                <img src="data/wildflowermeadow.jpeg"
-                alt="Front view of the wildflower meadow on the campus of the University of Graz">
-                <figcaption>Source: Own photograph, November 2026</figcaption>
-            </figure>
+                <figure class="pic-right">
+                    <img src="data/wildflowermeadow.jpeg"
+                    alt="Front view of the wildflower meadow on the campus of the University of Graz">
+                    <figcaption>Source: Own photograph, November 2026</figcaption>
+                </figure>
         </div>
 
         <!-- Eintrag 4 -->
@@ -79,30 +83,30 @@
                 <section class="cardright">
                     <div id="cardtitle4">The Roundabout</div>
                     <p>The roundabout in front of the former canteen is well-known, even famous among students. To many, it appears chaotic and confusing. Yet, it is so significant to the students that a nickname for it has even emerged.</p>
-                    <p>...</p>
+                    <p>Eileen:  My first week here, I would go to the Spar and Martin Auer in the roundabout, and I would almost get hit every time. It has taken me a while to get used to how to cross.</p>
                 </section>
             </div>
-            <figure class="pic-left">
-                <img src="data/roundabout.jpeg"
-                alt="View of the roundabout in front of the former canteen">
-                <figcaption>Source: Own photograph, November 2026</figcaption>
-            </figure>
+                <figure class="pic-left">
+                    <img src="data/roundabout.jpeg"
+                    alt="View of the roundabout in front of the former canteen">
+                    <figcaption>Source: Own photograph, November 2026</figcaption>
+                </figure>
         </div>
 
          <!-- Eintrag 5 -->
         <div class="entry">
             <div class="desc-left">
                 <section class="cardleft">
-                    <div id="cardtitle5">Botanical garden</div>
+                    <div id="cardtitle5">Botanical Garden</div>
                     <p>The Botanical Garden in Graz is part of the University of Graz and is used for both research and teaching. In addition to hosting various academic courses, the Botanical Garden is also a wonderful destination for a visit. There are many plants to discover, both inside and outside the greenhouses. In the outdoor area, benches provide a perfect spot to take a break.</p>
-                    <p>...</p>
+                    <p>Eileen: I took a beginner class in R here, and it is also near my bus-stop to walk home. I loved walking to take class here, and the classroom I was in had microscopes.</p>
                 </section>
             </div>
-            <figure class="pic-right">
-                <img src="data/botanicalgarden.jpeg"
-                alt="View of the greenhouses of the Botanical Garden">
-                <figcaption>Source: Own photograph, November 2026</figcaption>
-            </figure>
+                <figure class="pic-right">
+                    <img src="data/botanicalgarden.jpeg"
+                    alt="View of the greenhouses of the Botanical Garden">
+                    <figcaption>Source: Own photograph, November 2026</figcaption>
+                </figure>
         </div>
 
         <!-- Eintrag 6 -->
@@ -111,14 +115,15 @@
                 <section class="cardright">
                     <div id="cardtitle6">Sport Institute</div>
                     <p>The University Sports Institute (USI) is used for sports and fitness for students, staff, and graduates. There are hundreds of programs offered for both winter and summer semester including sports such as volleyball, fencing, and tae kwon do. It encourages the opportunity to have teamwork, physical activity, and a healthy lifestyle.</p>
+                    <p>Amelie: Most of my friends go for classes at the sports institute. I applied to do tae kwon do, but I couldn't make the waiting list. My flatmate does pilates with the sports institute.</p>
                     <p>...</p>
                 </section>
             </div>
-            <figure class="pic-left">
-                <img src="data/sportinstitute.jpeg"
-                alt="Corridor in the sports institute">
-                <figcaption>Source: Own photograph, November 2026</figcaption>
-            </figure>
+                <figure class="pic-left">
+                    <img src="data/sportinstitute.jpeg"
+                    alt="Corridor in the sports institute">
+                    <figcaption>Source: Own photograph, November 2026</figcaption>
+                </figure>
         </div>
 
          <!-- Eintrag 7 -->
@@ -127,14 +132,15 @@
                 <section class="cardleft">
                     <div id="cardtitle7">Boiler House Building</div>
                     <p>The boiler house, Heizhaus, is a campus building that used to be the university's old heating plant. Now, the building has lecture halls and offices. HS 12.01 and HS 12.11 are both known for their introductory lectures and where large examinations take place.</p>
+                    <p>Amelie: I've had 1 class in the boiler building, and they are primarily for big lectures. I also get my coffee from the vending machine here most days since it is across the geography/linguistic/mathematics building.</p>
                     <p>...</p>
                 </section>
             </div>
-            <figure class="pic-right">
-                <img src="data/boilerhousebuilding.jpeg"
-                alt="View of the entrance to the boiler house building">
-                <figcaption>Source: Own photograph, November 2026</figcaption>
-            </figure>
+                <figure class="pic-right">
+                    <img src="data/boilerhousebuilding.jpeg"
+                    alt="View of the entrance to the boiler house building">
+                    <figcaption>Source: Own photograph, November 2026</figcaption>
+                </figure>
         </div>
 
         <!-- Eintrag 8 -->
@@ -144,13 +150,14 @@
                     <div id="cardtitle8">RESOWI</div>
                     <p>The RESOWI building complex houses the faculty of law, business, economics, and social sciences. It is one of the University's major buildings and is easily identified by its modern architecture and large glass windows. It has lecture halls, study rooms, and a library. It also has many scientific fairs/events run there. </p>
                     <p>If you need a quiet place to study, you can often find a good spot on the fourth floor. The fourth floor is also perfect for just relaxing for a while, as it is less busy there.</p>
+                    <p>Amelie: I was in the presentation room at RESOWI for orientation for international students and to watch a movie for my political ecology class. The room was large and it was nice to see the entire campus from above.</p>
                 </section>
             </div>
-            <figure class="pic-left">
-                <img src="data/resowi.jpeg"
-                alt="View of the front side of the Resowi building">
-                <figcaption>Source: Own photograph, November 2026</figcaption>
-            </figure>
+                <figure class="pic-left">
+                    <img src="data/resowi.jpeg"
+                    alt="View of the front side of the Resowi building">
+                    <figcaption>Source: Own photograph, November 2026</figcaption>
+                </figure>
         </div>
 
          <!-- Eintrag 9 -->
@@ -162,27 +169,29 @@
                     <p>...</p>
                 </section>
             </div>
-            <figure class="pic-right">
-                <img src="data/molbiobuilding.jpeg"
-                alt="Facade of the molecular biology building">
-                <figcaption>Source: Own photograph, November 2026</figcaption>
-            </figure>
+                <figure class="pic-right">
+                    <img src="data/molbiobuilding.jpeg"
+                    alt="Facade of the molecular biology building">
+                    <figcaption>Source: Own photograph, November 2026</figcaption>
+                </figure>
         </div>
 
 <!-- Eintrag 10 -->
         <div class="entry">
             <div class="desc-right">
                 <section class="cardright">
-                    <div id="cardtitle10">Geography library</div>
+                    <div id="cardtitle10">Geography Library</div>
                     <p>The Geography Library is a subject library that supports geography students and other students in similar fields. It provides access to specialised literature, such as in depth maps, research, and information important to students and researchers. First floor being a large collection of maps, second floor with atlases & journals, and finally third floor with publications and volumes. </p>
                     <p>If you need help with your literature search, you can reach out to the library staff, they are always happy to assist with any questions. If you happen to need to print something quickly before a class, there is also a printer available here that you can use to print documents by scanning your student ID card.</p>
+                    <p>Amelie: I took a cave excursion class to the Lurgrotte Semriach caves last month, and I had to do research on the caves for my research project. I spent time with the different kinds of maps on the first floor before pulling out papers, articles, and books to help with my report. I was able to find geological features and research the drinking water of Styria.</p>
+                    <p>...</p>
                 </section>
             </div>
-            <figure class="pic-left">
-                <img src="data/librarygeography.jpeg"
-                alt="Entrance to the geography library">
-                <figcaption>Source: Own photograph, November 2026</figcaption>
-            </figure>
+                <figure class="pic-left">
+                    <img src="data/librarygeography.jpeg"
+                    alt="Entrance to the geography library">
+                    <figcaption>Source: Own photograph, November 2026</figcaption>
+                </figure>
         </div>
     </main>
 </body>
