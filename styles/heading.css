@@ -2,11 +2,10 @@ header {
     position: fixed;
     left: 0;right: 0;top: 0;
     z-index: 1001;
-    box-sizing: border-box;
     background-color: #ffd500ff;
-    border-bottom: 2px solid #000000;
+    border-bottom: 1px solid grey;
     box-shadow: 0 2px 8px #0000001a;
-    padding: 0 4rem;
+    padding: 1rem 2.5rem;
     padding-left: 2rem;
     display: flex;
     justify-content: space-between;
@@ -18,13 +17,63 @@ header {
     font-weight: 700;
     font-size: 2rem;
     text-align: left;
+    scroll-margin-top: 200px;
  }
 
-header p {
-    margin-block: 0.4rem;
-    max-width: 500px;
-    overflow-wrap: break-word;
+#dropdown {
+    position: relative;
 }
 
+#optToggleBtn {
+    position: relative;
+    z-index: 2;
+    padding: 10px 15px;
+    border: none;
+    font-weight: bold;
+    font-size: medium;
+    border-radius: 10px;
+    background-color:#ffd500ff;
+    cursor: pointer;
+    transition: filter 0.5s ease;
+}
 
+#optToggleBtn:hover {
+    filter: brightness(85%);
+}
 
+#dropdownOpt {
+    position: absolute;
+    top: 200%;
+    right: 0;
+    z-index: 1;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+}
+
+#dropdownOpt.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+#scrollBtn, .setBtns {
+    padding: 15px;
+    margin: 5px 0 5px;
+    border: none;
+    font-weight: bold;
+    font-size: medium;
+    border-radius: 10px;
+    background-color: #ffd500ff;
+    cursor: pointer;
+    transition: filter 0.5s ease;
+}
+
+#scrollBtn:hover, .setBtns:hover {
+    filter: brightness(85%);
+}
+
+#dropdownOpt .setBtns.active {
+    background-color: orange;
+}
