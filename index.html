@@ -11,11 +11,19 @@
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
     <link rel="stylesheet" href="styles/map.css">
     <script src="scripts/map.js" defer></script>
+    <script src="scripts/app.js" defer></script>
 </head>
 <body>
     <header>
-        <div class="title">Impressions by students of curated locations connected to the University of Graz</div>
-        <p>Dies ist das erste Midterm Group Projekt im Rahmen der VU "Einführung in GIS und digitale Geographien". Die Mitglieder bestehen aus Amelie M., Aurelian B.C., Eileen B. und Sebastian F.</p>
+        <div class="title">Impressions of curated locations connected to the University of Graz</div>
+        <div id="dropdown">
+            <button id="optToggleBtn">Options</button>
+            <div id="dropdownOpt">
+                <button class="setBtns active" data-set="default">Variant A</button>
+                <button class="setBtns" data-set="alt">Variant B</button>
+                <button id="scrollBtn">Jump to top</button>
+            </div>
+        </div>
     </header>
 
     <main>
@@ -24,7 +32,7 @@
                 <div id="aimtitle">What do we want to achieve with this project?</div>
                 <p>We aim to provide an overview of various locations that have become an essential part of our daily university life. Through this website, we want to offer students,as well as those new to the university, whether they are beginning their studies, starting a job on campus, or arriving for a semester abroad,a glimpse into the experiences of those already familiar with the environment. The website connects real-world locations with personal experiences, memories, and tips, thereby bridging the physical world and the online realm together. Furthermore, by incorporating these experiences and memories, we hope to foster a connection to the emotional dimension of university life.</p>
             </div>
-
+            <!-- Leaflet Map -->
             <div id="map" aria-label="Interactive map"></div>
         </div>
            
@@ -39,8 +47,11 @@
                 </section>
             </div>
             <figure class="pic-right">
-                <img src="data/mainbuilding.jpeg"
-                alt="Front view of the main building of the University of Graz">
+                <img class="toggle-img"
+                    src="data/mainbuilding.jpeg"
+                    data-default="data/mainbuilding.jpeg"
+                    data-alt="data/mainbuilding_var.jpeg"
+                    alt="Front view of the main building of the University of Graz">
                 <figcaption>Source: Own photograph, November 2026</figcaption>
             </figure>
         </div>
@@ -55,8 +66,11 @@
                 </section>
             </div>
                 <figure class="pic-left">
-                    <img src="data/library.jpeg"
-                    alt="View of the interior of the main library of the university of graz">
+                    <img class="toggle-img"
+                        src="data/library.jpeg"
+                        data-default="data/library.jpeg"
+                        data-alt="data/library_var.jpeg"
+                        alt="View of the interior of the main library of the university of graz">
                     <figcaption>Source: Own photograph, November 2026</figcaption>
                 </figure>
         </div>
@@ -71,8 +85,11 @@
                 </section>
             </div>
                 <figure class="pic-right">
-                    <img src="data/wildflowermeadow.jpeg"
-                    alt="Front view of the wildflower meadow on the campus of the University of Graz">
+                    <img class="toggle-img"
+                        src="data/wildflowermeadow.jpeg"
+                        data-default="data/wildflowermeadow.jpeg"
+                        data-alt="data/wildflowermeadow_var.jpeg"
+                        alt="Front view of the wildflower meadow on the campus of the University of Graz">
                     <figcaption>Source: Own photograph, November 2026</figcaption>
                 </figure>
         </div>
@@ -87,8 +104,11 @@
                 </section>
             </div>
                 <figure class="pic-left">
-                    <img src="data/roundabout.jpeg"
-                    alt="View of the roundabout in front of the former canteen">
+                    <img class="toggle-img"
+                        src="data/roundabout.jpeg"
+                        data-default="data/roundabout.jpeg"
+                        data-alt="data/roundabout_var.jpeg"
+                        alt="View of the roundabout in front of the former canteen">
                     <figcaption>Source: Own photograph, November 2026</figcaption>
                 </figure>
         </div>
@@ -103,8 +123,11 @@
                 </section>
             </div>
                 <figure class="pic-right">
-                    <img src="data/botanicalgarden.jpeg"
-                    alt="View of the greenhouses of the Botanical Garden">
+                    <img class="toggle-img"
+                        src="data/botanicalgarden.jpeg"
+                        data-default="data/botanicalgarden.jpeg"
+                        data-alt="data/botanicalgarden_var.jpeg"
+                        alt="View of the greenhouses of the Botanical Garden">
                     <figcaption>Source: Own photograph, November 2026</figcaption>
                 </figure>
         </div>
@@ -120,8 +143,11 @@
                 </section>
             </div>
                 <figure class="pic-left">
-                    <img src="data/sportinstitute.jpeg"
-                    alt="Corridor in the sports institute">
+                    <img class="toggle-img"
+                        src="data/sportinstitute.jpeg"
+                        data-default="data/sportinstitute.jpeg"
+                        data-alt="data/sportinstitute_var.jpeg"
+                        alt="Corridor in the sports institute">
                     <figcaption>Source: Own photograph, November 2026</figcaption>
                 </figure>
         </div>
@@ -137,8 +163,11 @@
                 </section>
             </div>
                 <figure class="pic-right">
-                    <img src="data/boilerhousebuilding.jpeg"
-                    alt="View of the entrance to the boiler house building">
+                    <img class="toggle-img"
+                        src="data/boilerhousebuilding.jpeg"
+                        data-default="data/boilerhousebuilding.jpeg"
+                        data-alt="data/boilerhousebuilding_var.jpeg"
+                        alt="View of the entrance to the boiler house building">
                     <figcaption>Source: Own photograph, November 2026</figcaption>
                 </figure>
         </div>
@@ -154,8 +183,11 @@
                 </section>
             </div>
                 <figure class="pic-left">
-                    <img src="data/resowi.jpeg"
-                    alt="View of the front side of the Resowi building">
+                    <img class="toggle-img"
+                        src="data/resowi.jpeg"
+                        data-default="data/resowi.jpeg"
+                        data-alt="data/resowi_var.jpeg"
+                        alt="View of the front side of the Resowi building">
                     <figcaption>Source: Own photograph, November 2026</figcaption>
                 </figure>
         </div>
@@ -170,8 +202,11 @@
                 </section>
             </div>
                 <figure class="pic-right">
-                    <img src="data/molbiobuilding.jpeg"
-                    alt="Facade of the molecular biology building">
+                    <img class="toggle-img"
+                        src="data/molbiobuilding.jpeg"
+                        data-default="data/molbiobuilding.jpeg"
+                        data-alt="data/molbiobuilding_var.jpeg"
+                        alt="Facade of the molecular biology building">
                     <figcaption>Source: Own photograph, November 2026</figcaption>
                 </figure>
         </div>
@@ -188,11 +223,17 @@
                 </section>
             </div>
                 <figure class="pic-left">
-                    <img src="data/librarygeography.jpeg"
-                    alt="Entrance to the geography library">
+                    <img class="toggle-img"
+                        src="data/librarygeography.jpeg"
+                        data-default="data/librarygeography.jpeg"
+                        data-alt="data/librarygeography_var.jpeg"
+                        alt="Entrance to the geography library">
                     <figcaption>Source: Own photograph, November 2026</figcaption>
                 </figure>
         </div>
     </main>
+    <footer>
+        <p>This website was made as an assignment for the course "Einführung in GIS und digitale Geographien" at the University of Graz. Group Members consist of Amelie M., Aurelian B. C., Eileen B. and Sebastian F. · Basemap © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
+    </footer>
 </body>
 </html>
