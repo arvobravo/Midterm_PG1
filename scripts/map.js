@@ -18,6 +18,13 @@ const locations = [
   { coords: [47.0791, 15.4487], targetId: "cardtitle10", title: "Geography Library"}
 ];
 
+L.control.scale({
+  position: "bottomleft",
+  metric: true,
+  imperial: false,
+  maxWidth: 200
+}).addTo(map)
+
 const legend = L.control({ position: "bottomright" });
 legend.onAdd = () => {
   const div = L.DomUtil.create("div", "map-legend");
